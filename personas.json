@@ -1,0 +1,10 @@
+[
+  { "id": "small-iphone", "platform": "ios", "profile": "In a hurry, taps fast, reads little, uses the phone with one hand.", "goal": "Get through the first launch and finish the main thing this app is for, then open every other screen once.", "locale": "en-US", "geo": [40.7128, -74.006],
+    "device": { "simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light" } },
+  { "id": "ipad", "platform": "ios", "profile": "Uses a tablet at home, patient, tries every setting.", "goal": "Finish the main thing this app is for, and check that every screen makes good use of a large display.", "locale": "en-US", "geo": [40.7128, -74.006],
+    "device": { "simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "large", "theme": "light" } },
+  { "id": "large-text", "platform": "ios", "profile": "Has weak eyesight and needs the largest text there is, with more contrast and less motion.", "goal": "Finish the main thing this app is for. Every text must stay readable and every button reachable.", "locale": "en-US", "geo": [40.7128, -74.006],
+    "device": { "simulator": "iPhone 16", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true } },
+  { "id": "android-phone", "platform": "android", "profile": "Has used Android for years, relies on the system back button, dark mode everywhere.", "goal": "Get through the first launch and finish the main thing this app is for, use the back button on every screen, then close the app and open it again.", "locale": "en-US", "geo": [40.7128, -74.006],
+    "device": { "name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark" } }
+]
